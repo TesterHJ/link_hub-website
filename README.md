@@ -8,13 +8,16 @@
 ## 주요 기능
 
 ### 일반 사용자 기능
+- **메인 화면**: 4장의 배경 이미지가 16초 주기로 순환 페이드 전환되며, 모달이 열릴 때 배경 스크롤 잠금(`modal-open`), `ESC` 키 누르기, 모달 바깥 배경 클릭으로 창을 닫을 수 있습니다.
+  - ![메인 화면 배경 1](docs/screenshots/main-slideshow1.png)
+  - ![메인 화면 배경 2](docs/screenshots/main-slideshow2.png)
+  - ![메인 화면 배경 3](docs/screenshots/main-slideshow3.png)
+  - ![메인 화면 배경 4](docs/screenshots/main-slideshow4.png)
 - **카테고리별 사이트 조회 및 설명 툴팁**: **학교 사이트**(`school`)와 **도구 사이트**(`tool`) 카드를 선택해 모달 창에서 등록된 사이트를 확인하고 새 탭에서 바로 열 수 있으며, 사이트 아이콘에 마우스를 올리면 등록된 사이트 설명(`data-desc`)이 툴팁으로 표시됩니다(설명이 없는 경우 `"설명이 없습니다"`로 안내).
   - ![학교 사이트 조회 및 설명 툴팁 화면](docs/screenshots/category-sites1.png)
   - ![도구 사이트 조회 및 설명 툴팁 화면](docs/screenshots/category-sites2.png)
 - **사이트 추가 요청**: 요청 모달에서 사이트 이름, 주소(`url`), 카테고리, 요청 이유를 입력해 `requests` 컬렉션에 추가 요청을 제출할 수 있습니다.
   - ![사이트 추가 요청 모달 화면](docs/screenshots/add-request-modal.png)
-- **배경 슬라이드쇼 및 모달 UX**: 4장의 배경 이미지가 16초 주기로 순환 페이드 전환되며, 모달이 열릴 때 배경 스크롤 잠금(`modal-open`), `ESC` 키 누르기, 모달 바깥 배경 클릭으로 창을 닫을 수 있습니다.
-  - ![메인 화면 및 배경 슬라이드쇼](docs/screenshots/main-slideshow.png)
 
 ### 관리자 기능
 - **관리자 로그인 / 로그아웃**: 환경 변수(`ADMIN_USER`, `ADMIN_PASS`)로 인증을 수행하며, 로그인 성공 시 사이트 추가 폼과 **요청 목록** 버튼이 활성화됩니다.
